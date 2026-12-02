@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MK Tour and Travels</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">MK <span>TOUR & TRAVELS</span></div>
+    <a href="#cars" class="nav-btn">Book Now</a>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="tag">YOUR JOURNEY, OUR PRIORITY</p>
+        <h1>Travel in Comfort.<br>
+        <span>Travel with MK.</span></h1>
+
+        <p class="hero-text">
+            Reliable rides, comfortable journeys and hassle-free
+            bookings. Choose your car and travel with us.
+        </p>
+
+        <a href="#cars" class="primary-btn">Explore Our Cars</a>
+        <a href="tel:+918767484544" class="secondary-btn">Call Now</a>
+    </div>
+</section>
+
+<section class="about">
+    <p class="section-tag">WELCOME TO MK</p>
+    <h2>Your Trusted Travel Partner</h2>
+    <p>
+        Whether it's city travel, airport transfers, family trips
+        or outstation journeys, MK Tour and Travels is here
+        to make your journey comfortable and memorable.
+    </p>
+</section>
+
+<section class="cars" id="cars">
+    <p class="section-tag">OUR VEHICLES</p>
+    <h2>Choose Your Ride</h2>
+
+    <div class="car-grid">
+
+        <div class=<img src="{{ url_for('static', filename='wagonr.jpg') }}" alt="WagonR">d">
+            <div class="car-image">
+                <img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=900&q=85" alt="Dzire">
+            </div>
+
+            <div class="car-details">
+                <span class="badge">COMFORT RIDE</span>
+                <h3>Maruti Suzuki Dzire</h3>
+                <p>Comfortable sedan for city rides,
+                airport transfers and outstation trips.</p>
+
+                <ul>
+                    <li>Comfortable seating</li>
+                    <li>Family-friendly ride</li>
+                    <li>City & outstation travel</li>
+                </ul>
+
+                <a class="book-btn"
+                   href="https://wa.me/919136012387?text=Hello%20MK%20Tour%20and%20Travels%2C%20I%20want%20to%20book%20Dzire."
+                   target="_blank">
+                   Book Dzire on WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <div class="car-image">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85" alt="WagonR">
+            </div>
+
+            <div class="car-details">
+                <span class="badge">CITY RIDE</span>
+                <h3>Maruti Suzuki WagonR</h3>
+                <p>A practical and comfortable car
+                for everyday travel and city rides.</p>
+
+                <ul>
+                    <li>Convenient city travel</li>
+                    <li>Comfortable ride</li>
+                    <li>Local travel & trips</li>
+                </ul>
+
+                <a class="book-btn"
+                   href="https://wa.me/919136012387?text=Hello%20MK%20Tour%20and%20Travels%2C%20I%20want%20to%20book%20WagonR."
+                   target="_blank">
+                   Book WagonR on WhatsApp
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="services">
+    <p class="section-tag">OUR SERVICES</p>
+    <h2>Travel Made Easy</h2>
+
+    <div class="service-grid">
+        <div class="service-card">
+            <h3>City Rides</h3>
+            <p>Comfortable local rides for your daily travel.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Airport Transfers</h3>
+            <p>Convenient airport pickup and drop services.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Outstation Trips</h3>
+            <p>Travel outside Mumbai with comfort.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Family Trips</h3>
+            <p>Travel together with a comfortable ride.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <p class="section-tag">CONTACT US</p>
+    <h2>Book Your Journey Today</h2>
+    <p>Contact us directly to plan your next ride.</p>
+
+    <a href="https://wa.me/919136012387"
+       class="whatsapp-btn" target="_blank">
+       WhatsApp Booking
+    </a>
+
+    <a href="tel:+918767484544" class="call-btn">
+       Call Us
+    </a>
+
+    <a href="https://www.instagram.com/mk_prince_/"
+       target="_blank" class="insta-btn">
+       Instagram
+    </a>
+</section>
+
+<footer>
+    <h3>MK TOUR & TRAVELS</h3>
+    <p>Making every journey comfortable.</p>
+    <p>© 2026 MK Tour and Travels. All rights reserved.</p>
+</footer>
+
+<a href="https://wa.me/919136012387"
+   class="floating-whatsapp" target="_blank">
+   WhatsApp
+</a>
+
+</body>
+</html>
